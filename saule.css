@@ -1,0 +1,95 @@
+/*Fons*/
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #050508;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #ecf0f1;
+    overflow: hidden;
+}
+
+/*Pirmā fāze*/
+#phase-title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #00d2ff;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+    transition: color 0.5s ease;
+}
+
+/*Punktu skaitītājs*/
+.score-board {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #fff;
+    text-shadow: 0 0 10px rgba(255,255,255,0.3);
+}
+
+/*Dati*/
+.info-container {
+    text-align: center;
+    margin-bottom: 30px;
+    height: 50px;
+}
+
+.info-text {
+    font-size: 16px;
+    color: #85929e;
+    margin: 2px 0;
+}
+
+#auto-info {
+    color: #ffaa00;
+    font-weight: bold;
+    display: none; 
+}
+
+/*Zvaigzne ekrāna vidū*/
+#click-circle {
+    border-radius: 50%;
+    background-color: #00d2ff; 
+    cursor: pointer;
+    /* LABOJUMS: width un height pāreja tagad ir 0.5s, transform (klikšķim) paliek ātrs */
+    transition: transform 0.05s ease, background-color 0.5s ease, box-shadow 0.5s ease, width 0.5s ease, height 0.5s ease;
+    box-shadow: 0 0 30px #00d2ff, 0 0 60px rgba(0, 210, 255, 0.4);
+}
+
+/*Saules animācija*/
+#click-circle:active {
+    transform: scale(1.08);
+}
+
+/*Uzlabojums vai restart*/
+#upgrade-btn {
+    margin-top: 40px;
+    padding: 15px 32px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #fff;
+    background-color: #34495e;
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+}
+
+#upgrade-btn:hover:not(:disabled) {
+    background-color: #4f5d75;
+    transform: translateY(-2px);
+}
+
+#upgrade-btn:disabled {
+    background-color: #1a1a24;
+    color: #555;
+    cursor: not-allowed;
+    box-shadow: none;
+    transform: none;
+}
